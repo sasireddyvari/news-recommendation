@@ -2,11 +2,10 @@
 
 Multinomial Naive Bayes experiment for classifying news text; includes notebooks, project documents and a serialized classifier.
 
-**Status:** ML experiment.
+## Implemented capabilities
 
-## Problem and approach
-
-A classical text classifier provides an interpretable baseline for news routing and categorization.
+- Implemented news text classification using Multinomial Naive Bayes.
+- Included a serialized classifier and a model inspection notebook.
 
 ## Architecture / workflow
 
@@ -16,7 +15,7 @@ News text → text preprocessing → feature representation → classifier → c
 
 ## Advantages and trade-offs
 
-A classical text classifier provides an interpretable baseline for news routing and categorization. The historical notebook filename reports 92% accuracy. Historical notebook result.
+A classical classifier offers a lightweight baseline for news categorization.
 
 ## Repository structure
 
