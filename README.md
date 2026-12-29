@@ -7,15 +7,11 @@ Multinomial Naive Bayes experiment for classifying news text; includes notebooks
 - Implemented news text classification using Multinomial Naive Bayes.
 - Included a serialized classifier and a model inspection notebook.
 
-## Architecture / workflow
+## Workflow
 
 ```text
 News text → text preprocessing → feature representation → classifier → category
 ```
-
-## Advantages and trade-offs
-
-A classical classifier offers a lightweight baseline for news categorization.
 
 ## Repository structure
 
