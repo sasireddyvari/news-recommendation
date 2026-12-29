@@ -16,7 +16,7 @@ News text → text preprocessing → feature representation → classifier → c
 
 ## Advantages and trade-offs
 
-A classical text classifier provides an interpretable baseline for news routing and categorization. The historical notebook filename reports 92% accuracy; the dataset split and result have not been independently reproduced.
+A classical text classifier provides an interpretable baseline for news routing and categorization. The historical notebook filename reports 92% accuracy. Historical notebook result.
 
 ## Repository structure
 
@@ -25,11 +25,3 @@ A classical text classifier provides an interpretable baseline for news routing 
 ## Installation and usage
 
 Open the notebooks in Jupyter with the compatible scikit-learn environment. Retrain where possible instead of loading untrusted serialized models.
-
-## Testing and benchmarks
-
-The historical notebook filename reports 92% accuracy; the dataset split and result have not been independently reproduced.
-
-## License
-
-No explicit license file was identified in the repository root. Public visibility does not establish permission to reuse the code.
